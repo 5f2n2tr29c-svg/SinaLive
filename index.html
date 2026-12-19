@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="sinaLive - تابع مباريات كرة القدم والنتائج والأخبار الرياضية.">
+  <meta name="theme-color" content="#07111f">
+  <title>sinaLive | مباريات اليوم</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="sinaLive home">
+      <img src="assets/logo.svg" alt="" class="brand-mark">
+      <span class="brand-name">sina<span>Live</span></span>
+    </a>
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+      <a class="active" href="#matches" data-i18n="nav_matches">المباريات</a>
+      <a href="#leagues" data-i18n="nav_leagues">البطولات</a>
+      <a href="#news" data-i18n="nav_news">الأخبار</a>
+    </nav>
+    <div class="top-actions">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Change language">EN</button>
+      <a class="outline-btn" href="#about" data-i18n="contact">تواصل معنا</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span data-i18n="hero_tag">كل الكورة في مكان واحد</span></div>
+        <h1><span data-i18n="hero_title_1">عيش أجواء</span><br><em>sinaLive</em></h1>
+        <p data-i18n="hero_desc">تابع جدول المباريات والنتائج وأهم أخبار كرة القدم، بتجربة سريعة وواضحة على كل أجهزتك.</p>
+        <a class="primary-btn" href="#matches"><span data-i18n="hero_cta">شوف مباريات اليوم</span><span aria-hidden="true">←</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-ball">⚽</div>
+        <div class="hero-chip chip-top"><span class="live-dot"></span> MATCH CENTER</div>
+        <div class="hero-chip chip-bottom">90' <b>+</b> LIVE</div>
+      </div>
+    </section>
+
+    <section class="content-section" id="matches">
+      <div class="section-heading">
+        <div><span class="section-kicker" data-i18n="today_kicker">على مدار اليوم</span><h2 data-i18n="today_title">مباريات اليوم</h2></div>
+        <span class="date-pill" id="todayDate"></span>
+      </div>
+      <div class="filter-row">
+        <div class="filters" id="leagueFilters">
+          <button class="filter active" data-league="all" data-i18n="all">الكل</button>
+          <button class="filter" data-league="egypt" data-i18n="egypt">مصر</button>
+          <button class="filter" data-league="england" data-i18n="england">إنجلترا</button>
+          <button class="filter" data-league="europe" data-i18n="europe">أوروبا</button>
+        </div>
+        <span class="small-note" data-i18n="demo_note">بيانات تجريبية قابلة للتعديل</span>
+      </div>
+      <div class="match-grid" id="matchList"></div>
+    </section>
+
+    <section class="content-section leagues-section" id="leagues">
+      <div class="section-heading"><div><span class="section-kicker" data-i18n="leagues_kicker">تابع منافساتك المفضلة</span><h2 data-i18n="leagues_title">أبرز البطولات</h2></div></div>
+      <div class="league-grid">
+        <article class="league-card"><span class="league-icon">🇪🇬</span><div><h3 data-i18n="premier_egypt">الدوري المصري</h3><p>Egyptian Premier League</p></div><span class="card-arrow">↗</span></article>
+        <article class="league-card"><span class="league-icon">🏴</span><div><h3 data-i18n="premier_england">الدوري الإنجليزي</h3><p>Premier League</p></div><span class="card-arrow">↗</span></article>
+        <article class="league-card"><span class="league-icon">🇪🇸</span><div><h3 data-i18n="la_liga">الدوري الإسباني</h3><p>La Liga</p></div><span class="card-arrow">↗</span></article>
+        <article class="league-card"><span class="league-icon">⭐</span><div><h3 data-i18n="champions">دوري أبطال أوروبا</h3><p>UEFA Champions League</p></div><span class="card-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="content-section news-section" id="news">
+      <div class="section-heading"><div><span class="section-kicker" data-i18n="news_kicker">من عالم المستديرة</span><h2 data-i18n="news_title">آخر الأخبار</h2></div></div>
+      <div class="news-placeholder">
+        <div class="news-symbol">✦</div>
+        <div><h3 data-i18n="news_empty_title">مساحتك للأخبار الرياضية</h3><p data-i18n="news_empty_desc">أضف هنا أخبارًا أصلية من إعدادك أو روابط لمصادر مرخصة مع ذكر المصدر.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about">
+    <a class="brand footer-brand" href="#"><img src="assets/logo.svg" alt="" class="brand-mark"><span class="brand-name">sina<span>Live</span></span></a>
+    <p data-i18n="footer_text">منصة رياضية لمتابعة النتائج والأخبار. لا نقدم بثًا غير مرخص للمباريات.</p>
+    <span>© <span id="year"></span> sinaLive</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
